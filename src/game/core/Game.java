@@ -24,7 +24,7 @@ public class Game extends Canvas implements Runnable,MouseListener,MouseMotionLi
 	public static final int FPS = 60;
 
 	private JFrame frame;
-	private final String title = "RSA Jogo Girotto";
+	private final String title = "RSA Cooking";
 	private BufferedImage screen = new BufferedImage(screenW,screenH,BufferedImage.TYPE_4BYTE_ABGR_PRE);
 
 	public Font textFont = new Font(Font.MONOSPACED, Font.PLAIN, 30);
@@ -71,7 +71,7 @@ public class Game extends Canvas implements Runnable,MouseListener,MouseMotionLi
 		frame.setVisible(true);
 		frame.setResizable(true);
 		frame.setLocationRelativeTo(null);
-//		frame.setExtendedState(JFrame.MAXIMIZED_BOTH);
+		frame.setExtendedState(JFrame.MAXIMIZED_BOTH); // iniciar maximizado
 		frame.setMinimumSize(this.getPreferredSize());
 		requestFocus();
 	}
